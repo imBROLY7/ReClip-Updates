@@ -1,8 +1,8 @@
 {
-  "latest_version_code": 4,
-  "min_required_version_code": 4,
-  "latest_version_name": "4.0",
-  "download_url": "https://github.com/imBROLY7/ReClip-Updates/releases/latest",
+  "latest_version_code": 5,
+  "min_required_version_code": 5,
+  "latest_version_name": "1.01",
   "force_update": true,
-  "message": "Une nouvelle version de ReClip est disponible."
+  "download_url": "https://github.com/imBROLY7/ReClip-Updates/releases/latest/download/ReClip.apk",
+  "message": "ReClip v1.01 is available! New UI, 15 languages, 45 FPS, and Screen Translation (BETA)."
 }
