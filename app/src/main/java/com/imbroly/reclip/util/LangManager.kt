@@ -101,13 +101,7 @@ object LangManager {
         "clip_saved" to "✅ Clip saved to Gallery!",
         "clip_error" to "⚠️ Could not save clip (storage/RAM)",
         "whats_new_title" to "What's New in ReClip v1.02",
-        "whats_new_body" to "• Real game FPS via Shizuku (Shizuku OK / Shizuku required)
-• Quick duration dropdown (▾) on ReClip bubble & quick menu (▾) on Translate bubble
-• Click-through Lock & Transparent mode for Perf bar (single-line layout)
-• Floating save confirmation banner + vibration (ROG Phone / RedMagic compatible)
-• Restored 1-click Unrestricted Battery permission
-• Modernized Switches, Sliders, separate Start/Stop buttons & 1-click Presets
-• All 15 languages synced in Screen Translate + Arabic RTL & Shimmer fixes",
+        "whats_new_body" to "• Real game FPS via Shizuku (Shizuku OK / Shizuku required)\n• Quick duration dropdown (▾) on ReClip bubble & quick menu (▾) on Translate bubble\n• Click-through Lock & Transparent mode for Perf bar (single-line layout)\n• Floating save confirmation banner + vibration (ROG Phone / RedMagic compatible)\n• Restored 1-click Unrestricted Battery permission\n• Modernized Switches, Sliders, separate Start/Stop buttons & 1-click Presets\n• All 15 languages synced in Screen Translate + Arabic RTL & Shimmer fixes",
         "btn_got_it" to "Got it",
         "update_title" to "Update Available",
         "update_btn" to "Download",
@@ -182,13 +176,7 @@ object LangManager {
         "clip_saved" to "✅ Clip sauvegardé dans la galerie !",
         "clip_error" to "⚠️ Erreur de sauvegarde (stockage/RAM)",
         "whats_new_title" to "Nouveautés v1.02",
-        "whats_new_body" to "• Vrais FPS du jeu via Shizuku (Shizuku OK / Shizuku requis)
-• Menu rapide (▾) collé aux bulles ReClip (durée en direct) et Traduction
-• Verrouillage traversant (click-through) et mode sans fond pour la barre Perf (1 ligne)
-• Bannière flottante + vibration à la sauvegarde (compatible ROG Phone / RedMagic)
-• Retour du bouton Batterie sans restriction en 1 clic
-• Interrupteurs, curseurs et boutons Démarrer/Arrêter modernisés + Préréglages 1 clic
-• 15 langues synchronisées dans Traduction + corrections Arabe RTL et effet lumineux",
+        "whats_new_body" to "• Vrais FPS du jeu via Shizuku (Shizuku OK / Shizuku requis)\n• Menu rapide (▾) collé aux bulles ReClip (durée en direct) et Traduction\n• Verrouillage traversant (click-through) et mode sans fond pour la barre Perf (1 ligne)\n• Bannière flottante + vibration à la sauvegarde (compatible ROG Phone / RedMagic)\n• Retour du bouton Batterie sans restriction en 1 clic\n• Interrupteurs, curseurs et boutons Démarrer/Arrêter modernisés + Préréglages 1 clic\n• 15 langues synchronisées dans Traduction + corrections Arabe RTL et effet lumineux",
         "btn_got_it" to "Compris",
         "update_title" to "Mise à jour disponible",
         "update_btn" to "Télécharger",
@@ -264,13 +252,7 @@ object LangManager {
         "clip_saved" to "✅ تم حفظ المقطع في المعرض!",
         "clip_error" to "⚠️ تعذر حفظ المقطع (التخزين/الرام)",
         "whats_new_title" to "ما الجديد في ⁦ReClip v1.02⁩",
-        "whats_new_body" to "• قراءة الإطارات الحقيقية عبر ⁦Shizuku⁩
-• قائمة سريعة (▾) بجانب فقاعة ⁦ReClip⁩ (تغيير المدة مباشرة) وبجانب فقاعة التعريب
-• قفل شفاف للمس ووضع بدون خلفية لشريط الأداء في سطر واحد
-• إشعار عائم مع اهتزاز عند حفظ المقطع (متوافق مع ⁦ROG Phone / RedMagic⁩)
-• إعادة زر البطارية بدون قيود بنقرة واحدة
-• تحديث شامل للأزرار والمنزلقات وفصل زري التشغيل والإيقاف + إعدادات سريعة
-• مزامنة 15 لغة في تعريب الألعاب + إصلاح محاذاة العربية وتأثير الإضاءة",
+        "whats_new_body" to "• قراءة الإطارات الحقيقية عبر ⁦Shizuku⁩\n• قائمة سريعة (▾) بجانب فقاعة ⁦ReClip⁩ (تغيير المدة مباشرة) وبجانب فقاعة التعريب\n• قفل شفاف للمس ووضع بدون خلفية لشريط الأداء في سطر واحد\n• إشعار عائم مع اهتزاز عند حفظ المقطع (متوافق مع ⁦ROG Phone / RedMagic⁩)\n• إعادة زر البطارية بدون قيود بنقرة واحدة\n• تحديث شامل للأزرار والمنزلقات وفصل زري التشغيل والإيقاف + إعدادات سريعة\n• مزامنة 15 لغة في تعريب الألعاب + إصلاح محاذاة العربية وتأثير الإضاءة",
         "btn_got_it" to "فهمت",
         "update_title" to "تحديث جديد متاح",
         "update_btn" to "تحميل",
