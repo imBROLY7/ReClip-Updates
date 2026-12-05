@@ -729,7 +729,7 @@ class ReplayService : Service() {
                 setStroke((2 * resources.displayMetrics.density).toInt(), Color.WHITE)
             }
             mainHandler.postDelayed({
-                if (!::clipBtn.isInitialized) return@post
+                if (!::clipBtn.isInitialized) return@postDelayed
                 clipBtn.text = "▶"
                 clipBtn.setTextColor(Color.parseColor("#00E676"))
                 pillView.background = GradientDrawable().apply {
