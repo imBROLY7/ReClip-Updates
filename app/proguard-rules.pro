@@ -1,0 +1,2 @@
+-keep class com.imbroly.reclip.IFpsService { *; }
+-keep class com.imbroly.reclip.shizuku.** { *; }

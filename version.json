@@ -1,8 +1,10 @@
 {
-  "latest_version_code": 5,
-  "min_required_version_code": 5,
-  "latest_version_name": "1.01",
-  "force_update": true,
-  "download_url": "https://github.com/imBROLY7/ReClip-Updates/releases/latest/download/ReClip.apk",
-  "message": "ReClip v1.01 is available! New UI, 15 languages, 45 FPS, and Screen Translation (BETA)."
+  "versionCode": 3,
+  "versionName": "1.02",
+  "apkUrl": "https://github.com/imBROLY/ReClip/releases/latest/download/ReClip-v1.02.apk",
+  "changelog": {
+    "en": "• Real game FPS via Shizuku (Shizuku OK / Shizuku required)\n• Quick duration dropdown (▾) on ReClip bubble & quick menu (▾) on Translate bubble\n• Click-through Lock & Transparent mode for Perf bar (1-line layout)\n• Floating save confirmation banner + vibration (ROG Phone / RedMagic fix)\n• Restored 1-click Battery Optimization bypass\n• Modernized Switches, Sliders, separate Start/Stop Perf buttons & 1-click Presets\n• 15 languages synced in Screen Translate (Source & Target) + Arabic RTL & Shimmer fixes",
+    "fr": "• Vrais FPS du jeu via Shizuku (Shizuku OK / Shizuku requis)\n• Menu rapide (▾) collé aux bulles ReClip (durée en direct) et Traduction\n• Verrouillage traversant (click-through) et mode sans fond pour la barre Perf (1 ligne)\n• Bannière flottante + vibration à la sauvegarde (compatible ROG Phone / RedMagic)\n• Retour du bouton Batterie sans restriction en 1 clic\n• Interrupteurs, curseurs et boutons Démarrer/Arrêter modernisés + Préréglages 1 clic\n• 15 langues synchronisées dans Traduction + corrections Arabe RTL et effet lumineux",
+    "ar": "• إطارات اللعب الحقيقية عبر Shizuku (تمت إزالة قراءة الشاشة الثابتة)\n• قائمة سريعة (▾) بجانب فقاعة ReClip لاختيار المدة مباشرة وبجانب فقاعة التعريب\n• قفل شفاف للمس (لا يمنع التصويب أو إطلاق النار) ووضع بدون خلفية لشريط الأداء في سطر واحد\n• إشعار عائم مع اهتزاز عند حفظ المقطع (متوافق مع ROG Phone و RedMagic)\n• إعادة زر استثناء البطارية بنقرة واحدة\n• تحديث كامل للأزرار والمنزلقات وفصل زري التشغيل والإيقاف + إعدادات مسبقة سريعة\n• مزامنة 15 لغة في تعريب الألعاب + إصلاح محاذاة العربية وتأثير الإضاءة"
+  }
 }
