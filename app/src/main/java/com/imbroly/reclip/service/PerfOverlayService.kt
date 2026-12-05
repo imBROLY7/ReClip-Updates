@@ -309,4 +309,52 @@ class PerfOverlayService : Service() {
 
         // Auto-fit single-line bar on narrow Portrait screens so it never wraps or clips
         if (prefs.perfLayoutMode != 1) {
-            val maxAllowedWidth = (resources.displayMetrics.widthPixels * 0.9
+            val maxAllowedWidth = (resources.displayMetrics.widthPixels * 0.94f)
+            var currentSp = prefs.perfTextSizeSp.toFloat()
+            overlayView.setTextSize(TypedValue.COMPLEX_UNIT_SP, currentSp)
+            while (currentSp > 6f && overlayView.paint.measureText(sb.toString()) + overlayView.paddingLeft + overlayView.paddingRight > maxAllowedWidth) {
+                currentSp -= 0.5f
+                overlayView.setTextSize(TypedValue.COMPLEX_UNIT_SP, currentSp)
+            }
+        }
+    }
+
+    private fun loadColor(valPct: Int, warn: Int, high: Int): Int = when {
+        valPct >= high -> Color.parseColor("#FF4D4F")
+        valPct >= warn -> Color.parseColor("#FFD600")
+        else -> Color.parseColor("#00E676")
+    }
+
+    private fun readCpuUsage(): Int {
+        return try {
+            val reader = RandomAccessFile("/proc/stat", "r")
+            val line = reader.readLine()
+            reader.close()
+            val toks = line.trim().split(Regex("\\s+"))
+            val idle = toks[4].toLong() + toks.getOrElse(5) { "0" }.toLong()
+            val total = toks.drop(1).take(7).sumOf { it.toLongOrNull() ?: 0L }
+            val diffTotal = (total - prevCpuTotal).coerceAtLeast(1L)
+            val diffIdle = (idle - prevCpuIdle).coerceAtLeast(0L)
+            prevCpuTotal = total
+            prevCpuIdle = idle
+            (((diffTotal - diffIdle) * 100L) / diffTotal).toInt().coerceIn(0, 100)
+        } catch (_: Throwable) {
+            0
+        }
+    }
+
+    private fun readGpuUsage(): Int {
+        val paths = listOf(
+            "/sys/class/kgsl/kgsl-3d0/gpu_busy_percentage",
+            "/sys/devices/platform/mali/utilization"
+        )
+        for (p in paths) {
+            try {
+                val txt = java.io.File(p).readText().trim().replace("%", "").trim()
+                val v = txt.toIntOrNull()
+                if (v != null) return v.coerceIn(0, 100)
+            } catch (_: Throwable) {}
+        }
+        return 0
+    }
+}
